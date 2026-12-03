@@ -1,5 +1,5 @@
 <a class="story-item" href="{{ .RelPermalink }}">
-  {{ with .Resources.GetMatch "cover.*" }}{{ $s := .Fill "480x640 Center webp" }}<img src="{{ $s.RelPermalink }}" alt="" loading="lazy" width="480" height="640">{{ end }}
+  {{ with .Resources.GetMatch "cover.*" }}{{ $s := .Resize "480x webp" }}<img src="{{ $s.RelPermalink }}" alt="" loading="lazy" width="{{ $s.Width }}" height="{{ $s.Height }}">{{ end }}
   <div>
     <h3>{{ .Title }}</h3>
     <p>{{ .Description | default (.Plain | truncate 80) }}</p>
