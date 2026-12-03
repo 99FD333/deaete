@@ -20,7 +20,6 @@
         <p class="sign">逢坂 透</p>
       </div>
       {{ with index $pick 0 }}<a class="hero-pic mobile" href="{{ .url }}"><img src="{{ .src }}" alt="" width="360" height="480"><span class="cap">{{ .label }}</span></a>{{ end }}
-      <a class="soft-link" href="{{ "/kotozute/" | relURL }}">ことづてを届ける</a>
     </div>
     {{ if gt (len $pick) 1 }}{{ with index $pick 1 }}<a class="hero-pic right" href="{{ .url }}"><img src="{{ .src }}" alt="" width="360" height="480"><span class="cap">{{ .label }}</span></a>{{ end }}{{ else }}<span></span>{{ end }}
   </div>
@@ -43,8 +42,19 @@
 
 <section class="block">
   <h2>愛しい時間の言の葉</h2>
-  <div class="cards">
-    {{ range first 6 (shuffle (where site.RegularPages "Section" "kotonoha")) }}{{ partial "card.html" . }}{{ end }}
+  {{/* 全篇を置いておき、開くたびに6篇だけを表示する */}}
+  <div class="cards" id="home-cards">
+    {{ range $i, $p := shuffle (where site.RegularPages "Section" "kotonoha") }}<div class="card-slot"{{ if ge $i 6 }} hidden{{ end }}>{{ partial "card.html" $p }}</div>{{ end }}
+  </div>
+  <script>
+  (function(){
+    try{
+      var s=[].slice.call(document.querySelectorAll('#home-cards .card-slot'));
+      for(var i=s.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=s[i];s[i]=s[j];s[j]=t;}
+      s.forEach(function(el,k){ el.hidden = k>=6; if(k<6) el.parentNode.appendChild(el); });
+    }catch(e){}
+  })();
+  </script>
   </div>
   <a class="more" href="{{ "/kotonoha/" | relURL }}">すべての言の葉へ</a>
 </section>

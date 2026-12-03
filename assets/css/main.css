@@ -188,3 +188,10 @@ main{max-width:1080px; margin:0 auto; padding:0 20px}
   .hero-pic.mobile{display:block; width:min(60%,230px); margin:0 auto 28px}
   .hero-pic.mobile .cap{position:static; display:block; opacity:1; margin-top:2px; color:var(--ink-soft); text-shadow:none}
 }
+
+/* トップの6篇 */
+#home-cards .card-slot{display:flex}
+#home-cards .card-slot[hidden]{display:none}
+#home-cards .card-slot > .card{flex:1}
+.pf-hist{line-height:2.2; font-size:.95rem}
+.kz-lead{line-height:2.2; margin:0 0 1.4em}
