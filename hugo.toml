@@ -32,13 +32,13 @@ buildFuture = true
 
 [menus]
   [[menus.main]]
-    name = "愛しい時間の言の葉"
+    name = "言の葉"
     pageRef = "/kotonoha"
-    weight = 10
-  [[menus.main]]
-    name = "出逢いの物語"
-    pageRef = "/monogatari"
     weight = 20
+  [[menus.main]]
+    name = "物語"
+    pageRef = "/monogatari"
+    weight = 10
   [[menus.main]]
     name = "プロフィール"
     pageRef = "/profile"

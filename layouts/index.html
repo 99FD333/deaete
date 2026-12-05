@@ -41,7 +41,15 @@
 </section>
 
 <section class="block">
-  <h2>愛しい時間の言の葉</h2>
+  <h2>出逢いの物語</h2>
+  <div class="stories">
+    {{ range first 3 (where site.RegularPages "Section" "monogatari") }}{{ partial "story-item.html" . }}{{ end }}
+  </div>
+  <a class="more" href="{{ "/monogatari/" | relURL }}">すべての物語へ</a>
+</section>
+
+<section class="block">
+  <h2>愛しい瞬間の言の葉</h2>
   {{/* 全篇を置いておき、開くたびに6篇だけを表示する */}}
   <div class="cards" id="home-cards">
     {{ range $i, $p := shuffle (where site.RegularPages "Section" "kotonoha") }}<div class="card-slot"{{ if ge $i 6 }} hidden{{ end }}>{{ partial "card.html" $p }}</div>{{ end }}
@@ -57,14 +65,6 @@
   </script>
   </div>
   <a class="more" href="{{ "/kotonoha/" | relURL }}">すべての言の葉へ</a>
-</section>
-
-<section class="block">
-  <h2>出逢いの物語</h2>
-  <div class="stories">
-    {{ range first 3 (where site.RegularPages "Section" "monogatari") }}{{ partial "story-item.html" . }}{{ end }}
-  </div>
-  <a class="more" href="{{ "/monogatari/" | relURL }}">すべての物語へ</a>
 </section>
 
 {{ end }}
