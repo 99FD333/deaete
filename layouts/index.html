@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{/* トップの左右に出す絵の候補：絵のある言の葉と物語すべて */}}
 {{ $pics := slice }}
-{{ range where site.RegularPages "Section" "in" (slice "kotonoha" "monogatari") }}
+{{ range where site.RegularPages "Section" "in" (slice "kotonoha" "monogatari" "hitobito") }}
   {{ $p := . }}
   {{ with .Resources.GetMatch "cover.*" }}
     {{ $img := .Fill "360x480 Center webp" }}
@@ -49,6 +49,14 @@
 </section>
 
 <section class="block">
+  <h2>忘れることのない人々</h2>
+  <div class="stories">
+    {{ range first 3 (where site.RegularPages "Section" "hitobito") }}{{ partial "story-item.html" . }}{{ end }}
+  </div>
+  <a class="more" href="{{ "/hitobito/" | relURL }}">すべての人々へ</a>
+</section>
+
+<section class="block">
   <h2>愛しい瞬間の言の葉</h2>
   {{/* 全篇を置いておき、開くたびに6篇だけを表示する */}}
   <div class="cards" id="home-cards">
@@ -65,14 +73,6 @@
   </script>
   </div>
   <a class="more" href="{{ "/kotonoha/" | relURL }}">すべての言の葉へ</a>
-</section>
-
-<section class="block">
-  <h2>忘れることのない人々</h2>
-  <div class="stories">
-    {{ range first 3 (where site.RegularPages "Section" "hitobito") }}{{ partial "story-item.html" . }}{{ end }}
-  </div>
-  <a class="more" href="{{ "/hitobito/" | relURL }}">すべての人々へ</a>
 </section>
 
 <section class="block">

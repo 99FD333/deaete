@@ -36,7 +36,7 @@ buildFuture = true
   [[menus.main]]
     name = "言の葉"
     pageRef = "/kotonoha"
-    weight = 20
+    weight = 30
   [[menus.main]]
     name = "物語"
     pageRef = "/monogatari"
@@ -44,7 +44,7 @@ buildFuture = true
   [[menus.main]]
     name = "人々"
     pageRef = "/hitobito"
-    weight = 30
+    weight = 20
   [[menus.main]]
     name = "風景"
     pageRef = "/fukei"
