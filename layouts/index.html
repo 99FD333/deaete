@@ -68,6 +68,14 @@
 </section>
 
 <section class="block">
+  <h2>忘れることのない人々</h2>
+  <div class="stories">
+    {{ range first 3 (where site.RegularPages "Section" "hitobito") }}{{ partial "story-item.html" . }}{{ end }}
+  </div>
+  <a class="more" href="{{ "/hitobito/" | relURL }}">すべての人々へ</a>
+</section>
+
+<section class="block">
   <h2>心を癒す風景とすべて</h2>
   <div class="fk-grid">
     {{ range first 6 (where site.RegularPages "Section" "fukei") }}{{ partial "fukei-thumb.html" . }}{{ end }}

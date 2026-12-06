@@ -42,6 +42,10 @@ buildFuture = true
     pageRef = "/monogatari"
     weight = 10
   [[menus.main]]
+    name = "人々"
+    pageRef = "/hitobito"
+    weight = 30
+  [[menus.main]]
     name = "風景"
     pageRef = "/fukei"
     weight = 40
