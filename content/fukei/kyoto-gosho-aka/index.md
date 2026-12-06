@@ -2,6 +2,7 @@
 title: 京都御所の赤
 area: ["京都", "紅葉"]
 cover: "2577.jpg"
+weight: 10
 date: 2026-12-06T21:00:00+09:00
 draft: false
 ---
