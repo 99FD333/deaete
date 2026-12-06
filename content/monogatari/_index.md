@@ -1,4 +1,7 @@
 ---
+cascade:
+  build:
+    publishResources: false
 title: 出逢いの物語
 aliases: ["/hitobito/"]
 ---

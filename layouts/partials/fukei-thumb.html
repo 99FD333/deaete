@@ -1,0 +1,5 @@
+{{ $img := "" }}{{ with .Params.cover }}{{ $img = $.Resources.Get . }}{{ end }}{{ if not $img }}{{ $img = .Resources.GetMatch "*.jpg" }}{{ end }}
+<a class="fk-item" href="{{ .RelPermalink }}">
+  {{ with $img }}{{ $t := .Fill "480x480 Center webp q80" }}<img src="{{ $t.RelPermalink }}" alt="" loading="lazy" width="480" height="480">{{ end }}
+  <span>{{ .Title }}</span>
+</a>

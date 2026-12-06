@@ -1,0 +1,1 @@
+{{ with .Page.Resources.Get (.Get 0) }}{{ $m := .Resize "1000x webp q82" }}<figure class="fk-photo"><img src="{{ $m.RelPermalink }}" alt="" loading="lazy" width="{{ $m.Width }}" height="{{ $m.Height }}"></figure>{{ end }}

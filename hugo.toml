@@ -40,13 +40,17 @@ buildFuture = true
     pageRef = "/monogatari"
     weight = 10
   [[menus.main]]
+    name = "風景"
+    pageRef = "/fukei"
+    weight = 40
+  [[menus.main]]
     name = "プロフィール"
     pageRef = "/profile"
-    weight = 35
+    weight = 50
   [[menus.main]]
     name = "ことづて"
     pageRef = "/kotozute"
-    weight = 40
+    weight = 60
 
 [markup.goldmark.renderer]
   hardWraps = true

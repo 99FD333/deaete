@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="block fukei">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Content }}<div class="lead">{{ . }}</div>{{ end }}
+  {{ $pages := .Pages.ByWeight }}
+  {{ $a0s := slice }}{{ range $pages }}{{ $a0s = $a0s | append (index .Params.area 0) }}{{ end }}
+  <nav class="cat-nav">{{ range uniq $a0s }}<a href="#{{ . | anchorize }}">{{ . }}</a>{{ end }}</nav>
+  {{ range uniq $a0s }}
+    {{ $a0 := . }}
+    <section class="fk-area" id="{{ $a0 | anchorize }}">
+      <h2 class="cat-title">{{ $a0 }}</h2>
+      {{ $in := slice }}{{ range $pages }}{{ if eq (index .Params.area 0) $a0 }}{{ $in = $in | append . }}{{ end }}{{ end }}
+      {{ $direct := slice }}{{ $a1s := slice }}
+      {{ range $in }}{{ if ge (len .Params.area) 2 }}{{ $a1s = $a1s | append (index .Params.area 1) }}{{ else }}{{ $direct = $direct | append . }}{{ end }}{{ end }}
+      {{ with $direct }}<div class="fk-grid">{{ range . }}{{ partial "fukei-thumb.html" . }}{{ end }}</div>{{ end }}
+      {{ range uniq $a1s }}
+        {{ $a1 := . }}
+        <h3 class="fk-sub">{{ $a1 }}</h3>
+        <div class="fk-grid">{{ range $in }}{{ if and (ge (len .Params.area) 2) (eq (index .Params.area 1) $a1) }}{{ partial "fukei-thumb.html" . }}{{ end }}{{ end }}</div>
+      {{ end }}
+    </section>
+  {{ end }}
+</section>
+{{ end }}

@@ -201,3 +201,22 @@ main{max-width:1080px; margin:0 auto; padding:0 20px}
 .story-item img{width:100%; height:auto}
 @media (max-width:600px){ .story-item{grid-template-columns:1fr} .story-item img{max-width:420px} }
 .pf-thanks{text-align:center; font-size:1.08rem; line-height:2.3; margin:2.2em 0!important}
+
+/* 心を癒す風景とすべて */
+.fk-area{padding-top:36px; scroll-margin-top:16px}
+.fk-sub{font-weight:500; font-size:.98rem; letter-spacing:.2em; color:var(--ai); margin:26px 0 14px}
+.fk-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:18px}
+.fk-item{display:block; color:var(--ink)}
+.fk-item:hover{text-decoration:none}
+.fk-item img{width:100%; height:auto; border-radius:3px; transition:opacity .4s}
+.fk-item:hover img{opacity:.85}
+.fk-item span{display:block; font-size:.9rem; letter-spacing:.1em; margin-top:8px}
+.fukei-single{max-width:760px; margin:0 auto; padding:40px 0 64px}
+.fk-crumb{font-size:.82rem; letter-spacing:.1em; color:var(--ink-soft); text-align:center; margin:0 0 10px}
+.fk-crumb a{color:var(--ink-soft)}
+.fukei-single h1{font-weight:500; font-size:clamp(1.4rem,4vw,1.8rem); letter-spacing:.2em; text-align:center; margin:0 0 48px}
+.fk-body{font-size:1.04rem; line-height:2.3; text-align:center}
+.fk-body p{margin:0 0 1.6em}
+.fk-photo{margin:0 auto 3.4em}
+.fk-photo img{max-width:100%; max-height:88vh; width:auto; margin:0 auto; border-radius:3px}
+.fukei-single .meta,.fukei-single .share{text-align:center}
