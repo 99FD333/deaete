@@ -1,5 +1,10 @@
 <footer class="site-footer">
   <p class="sign">逢坂 透</p>
-  {{ if or site.Params.x site.Params.threads }}<p>{{ with site.Params.x }}<a href="https://x.com/{{ . }}">X @{{ . }}</a>{{ end }}{{ if and site.Params.x site.Params.threads }}　{{ end }}{{ with site.Params.threads }}<a href="https://www.threads.com/@{{ . }}">Threads @{{ . }}</a>{{ end }}</p>{{ end }}
+  <p class="sns">
+    {{- with site.Params.note }}<a href="https://note.com/{{ . }}" target="_blank" rel="noopener">note</a>{{ end -}}
+    {{- with site.Params.x }}<a href="https://x.com/{{ . }}" target="_blank" rel="noopener">X</a>{{ end -}}
+    {{- with site.Params.threads }}<a href="https://www.threads.com/@{{ . }}" target="_blank" rel="noopener">Threads</a>{{ end -}}
+    {{- with site.Params.instagram }}<a href="https://www.instagram.com/{{ . }}/" target="_blank" rel="noopener">Instagram</a>{{ end -}}
+  </p>
   <p class="copy">© {{ now.Year }} 逢坂 透 ／ deaete.jp</p>
 </footer>
