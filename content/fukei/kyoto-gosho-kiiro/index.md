@@ -5,6 +5,12 @@ cover: "2565.jpg"
 weight: 20
 date: 2026-12-07T21:00:00+09:00
 draft: false
+visit:
+  name: 京都御所
+  map: 京都御所
+  links:
+    - label: 京都御所（宮内庁）
+      url: https://kyoto-gosho.kunaicho.go.jp/
 ---
 御所の樹々は、ドデーンと大きい
 この特別な場所で護られながら幾星霜

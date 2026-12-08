@@ -3,6 +3,15 @@
   <p class="fk-crumb"><a href="{{ "/fukei/" | relURL }}">風景</a>{{ range .Params.area }}　＞　<a href="{{ "/fukei/" | relURL }}#{{ . | anchorize }}">{{ . }}</a>{{ end }}</p>
   <h1>{{ .Title }}</h1>
   <div class="fk-body">{{ .Content }}</div>
+  {{ with .Params.visit }}
+  <aside class="fk-visit">
+    <p class="fk-visit-title">訪ねる</p>
+    <p><span class="fk-visit-name">{{ .name }}</span>
+      {{- with .map }}<a href="https://www.google.com/maps/search/?api=1&amp;query={{ . | urlquery }}" target="_blank" rel="noopener">地図で見る</a>{{ end -}}
+      {{- range .links }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{ end -}}
+    </p>
+  </aside>
+  {{ end }}
   <p class="meta">逢坂 透</p>
   <p class="share"><a href="https://x.com/intent/post?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Xでわかちあう</a></p>
   <nav class="prevnext"><span></span><a href="{{ "/fukei/" | relURL }}">風景の一覧へ</a><span></span></nav>

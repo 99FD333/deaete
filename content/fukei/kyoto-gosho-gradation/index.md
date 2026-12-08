@@ -5,6 +5,12 @@ cover: "2553.jpg"
 weight: 30
 date: 2026-12-08T21:00:00+09:00
 draft: false
+visit:
+  name: 京都御所
+  map: 京都御所
+  links:
+    - label: 京都御所（宮内庁）
+      url: https://kyoto-gosho.kunaicho.go.jp/
 ---
 ため息がでるほどに美しいピンクとオレンジのグラデーション
 

@@ -5,6 +5,12 @@ cover: "2616.jpg"
 weight: 100
 date: 2026-12-07T21:00:00+09:00
 draft: false
+visit:
+  name: 鴨川
+  map: "35.055306,135.753194"
+  links:
+    - label: 鴨川の案内（京都府・PDF）
+      url: https://www.pref.kyoto.jp/kamogawa/documents/1174953635257.pdf
 ---
 京都は水のしあわせに満ちた都市だと思う
 琵琶湖疏水で生活の用をまかない

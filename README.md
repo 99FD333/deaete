@@ -32,6 +32,7 @@
 ### 風景（fukei/名前/index.md）
 - 前付けに area（例: ["京都", "紅葉"]）、cover（一覧に出す写真）、weight（並び順）
 - 本文の写真は `{{< photo "2577.jpg" >}}`
+- ページ末尾の「訪ねる」枠は前付けの visit（name／map／links）。map は場所の名前か「緯度,経度」で、Googleマップのリンクを自動で作る
 - 写真の取り込み: `python3 tools/add_photos.py <写真フォルダ> content/fukei/<名前> 番号 番号 …`
   （長辺1500px・JPEG品質80に縮め、位置情報などの撮影データを消す）
 - 元の写真はデスクトップの「deaete写真」フォルダにある（サイトには縮小版だけ）

@@ -5,6 +5,12 @@ cover: "2577.jpg"
 weight: 10
 date: 2026-12-06T21:00:00+09:00
 draft: false
+visit:
+  name: 京都御所
+  map: 京都御所
+  links:
+    - label: 京都御所（宮内庁）
+      url: https://kyoto-gosho.kunaicho.go.jp/
 ---
 秋の盛り、京都御所の朝
 狭い境内に人だかりの寺院とは違う、広々とした空間
