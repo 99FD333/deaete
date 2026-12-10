@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="fukei-single tsubuyaki-single">
+  {{ with .Resources.Get (.Params.cover | default "cover.jpg") }}{{ $m := .Resize "1000x webp q82" }}<figure class="fk-photo"><img src="{{ $m.RelPermalink }}" alt="" width="{{ $m.Width }}" height="{{ $m.Height }}"></figure>{{ end }}
+  <h1>{{ .Title }}</h1>
+  <div class="fk-body">{{ .Content }}</div>
+  <p class="meta"><time>{{ .Date.Format "2006.1.2" }}</time>　逢坂 透</p>
+  <p class="share"><a href="https://x.com/intent/post?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Xでわかちあう</a></p>
+  <nav class="prevnext">
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+    <a href="{{ "/tsubuyaki/" | relURL }}">つぶやき一覧</a>
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ else }}<span></span>{{ end }}
+  </nav>
+</article>
+{{ end }}

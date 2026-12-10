@@ -50,6 +50,10 @@ buildFuture = true
     pageRef = "/fukei"
     weight = 40
   [[menus.main]]
+    name = "つぶやき"
+    pageRef = "/tsubuyaki"
+    weight = 45
+  [[menus.main]]
     name = "プロフィール"
     pageRef = "/profile"
     weight = 50

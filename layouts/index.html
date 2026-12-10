@@ -83,4 +83,12 @@
   <a class="more" href="{{ "/fukei/" | relURL }}">すべての風景へ</a>
 </section>
 
+<section class="block">
+  <h2>つぶやき</h2>
+  <div class="fk-grid">
+    {{ range first 6 (where site.RegularPages "Section" "tsubuyaki") }}{{ partial "fukei-thumb.html" . }}{{ end }}
+  </div>
+  <a class="more" href="{{ "/tsubuyaki/" | relURL }}">すべてのつぶやきへ</a>
+</section>
+
 {{ end }}

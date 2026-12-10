@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="block">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Content }}<div class="lead">{{ . }}</div>{{ end }}
+  <div class="fk-grid">{{ range .Pages }}{{ partial "fukei-thumb.html" . }}{{ end }}</div>
+</section>
+{{ end }}

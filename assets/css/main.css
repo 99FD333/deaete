@@ -227,3 +227,5 @@ main{max-width:1080px; margin:0 auto; padding:0 20px}
 .fk-visit p{margin:0; display:flex; flex-wrap:wrap; justify-content:center; align-items:baseline; gap:6px 18px; font-size:.92rem}
 .fk-visit .fk-visit-title{display:block; font-size:.8rem; letter-spacing:.3em; color:var(--ai); margin-bottom:10px}
 .fk-visit-name{letter-spacing:.12em}
+.tsubuyaki-single .fk-photo{margin-bottom:2.4em}
+.tsubuyaki-single h1{margin-bottom:40px}
