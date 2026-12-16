@@ -16,7 +16,6 @@
 | kotonoha/ | 愛しい瞬間の言の葉 | 言の葉 |
 | fukei/ | 心を癒す風景とすべて | 風景 |
 | hitobito/ | 忘れることのない人々 | 人々 |
-| tsubuyaki/ | つぶやき（写真＋心のままの言葉） | つぶやき |
 | profile.md | プロフィール | プロフィール |
 | kotozute/ | ことづて（FormSubmit のフォーム） | ことづて |
 
